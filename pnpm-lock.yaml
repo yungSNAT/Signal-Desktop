@@ -10083,7 +10083,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.4:
-    resolution: {integrity: sha512-VsC6n6vz1ihYYyZZwX7YZSF5l5x36ca17OC+a69h94YqB7X6XLwf+5MOgynYir2SLFUbl8gIYvBo8K8RoNQ6bQ==, tarball: https://registry.npmjs.org/shell-quote/-/shell-quote-1.8.4.tgz}
+    resolution: {integrity: sha512-2izliNaLoHrLDWLPwF7PAo2FnJQ5Dsw06JvZ3G2NWTt07RgO+FSB3J7msCfyk+YMA45L7mfq8AXf/a/CBMw9WQ==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.4/0d6a8b71-34fe-4ef2-a0fe-a43e112b0673/8a0f80ee-ed5a-4674-a364-52586936caf0/shell-quote-1.8.4.tgz}
     engines: {node: '>= 0.4'}
 
   side-channel-list@1.0.0:
@@ -10458,7 +10458,7 @@ packages:
     engines: {node: '>=6'}
 
   tar@7.5.15:
-    resolution: {integrity: sha512-dzGK0boVlC4W5QFuQN1EFSl3bIDYsk7Tj40U6eIBnK2k/8ml7TZ5agbI5j5+qnoVcAA+rNtBml8SEiLxZpNqRQ==, tarball: https://registry.npmjs.org/tar/-/tar-7.5.15.tgz}
+    resolution: {integrity: sha512-sPTsYaHyFlX4pgSrIofkv6yLr9nySHKhvVnpxvt1eFJPMC6zDmv8hsqqWFwUhvtEwwlbw81pMJQ4FE/8ckkGgg==, tarball: https://patch.socket.dev/patch/npm/tar/7.5.15/2fc78d78-d63b-4ee2-a18d-f55ff3915f8f/bc71307e-017b-4951-b6d9-61d9da4bd931/tar-7.5.15.tgz}
     engines: {node: '>=18'}
 
   temp-file@3.4.0:
